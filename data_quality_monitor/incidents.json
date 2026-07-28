@@ -1,0 +1,41 @@
+[
+  {
+    "date": "2026-07-24",
+    "table": "orders_fact",
+    "anomaly_type": "null_spike",
+    "column": "amount_usd",
+    "detail": "null_rate 1.00% -> 22.00%",
+    "fix": {
+      "fix_type": "example",
+      "description": "example"
+    },
+    "application_status": "held_for_human_review",
+    "similar_past_incidents_used": 0
+  },
+  {
+    "date": "2026-07-24",
+    "table": "orders_fact",
+    "anomaly_type": "distribution_shift",
+    "column": "amount_usd",
+    "detail": "mean shifted 68% (84.5 -> 142.0)",
+    "fix": {
+      "fix_type": "example",
+      "description": "example"
+    },
+    "application_status": "held_for_human_review",
+    "similar_past_incidents_used": 0
+  },
+  {
+    "date": "2026-07-24",
+    "table": "users_dim",
+    "anomaly_type": "schema_drift",
+    "column": "signup_country",
+    "detail": "dtype changed string -> integer",
+    "fix": {
+      "fix_type": "example",
+      "description": "example"
+    },
+    "application_status": "held_for_human_review",
+    "similar_past_incidents_used": 0
+  }
+]

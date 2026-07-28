@@ -1,0 +1,75 @@
+{
+  "goal": "test goal",
+  "created_at": "2026-07-24",
+  "tasks": [
+    {
+      "id": "task_1",
+      "title": "Set up project scaffolding",
+      "type": "coding",
+      "status": "in_progress",
+      "attempts": 2,
+      "stall_count": 1,
+      "last_note": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG"
+    },
+    {
+      "id": "task_2",
+      "title": "Implement core feature",
+      "type": "coding",
+      "status": "in_progress",
+      "attempts": 2,
+      "stall_count": 1,
+      "last_note": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG"
+    },
+    {
+      "id": "task_3",
+      "title": "Write unit tests",
+      "type": "testing",
+      "status": "in_progress",
+      "attempts": 2,
+      "stall_count": 1,
+      "last_note": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Testing sub-agent. Given a task, report on test coverage/results progress. Respond with ONLY JSON: {\"status\": ...\nG"
+    },
+    {
+      "id": "task_4",
+      "title": "Write README/usage docs",
+      "type": "documentation",
+      "status": "in_progress",
+      "attempts": 2,
+      "stall_count": 1,
+      "last_note": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Documentation sub-agent. Given a task, report on docs progress. Respond with ONLY JSON: {\"status\": \"done\"|\"in_...\nG"
+    }
+  ],
+  "decisions_log": [
+    {
+      "date": "2026-07-24",
+      "decision": "project initialized",
+      "reason": "goal: test goal"
+    }
+  ],
+  "status_reports": [
+    {
+      "date": "2026-07-24",
+      "report": "# Status Report \u2014 2026-07-24\nGoal: test goal\nProgress: 0/4 tasks done\n\n## Done\n(none)\n\n## In progress / pending\n- task_1: Set up project scaffolding (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG\n- task_2: Implement core feature (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG\n- task_3: Write unit tests (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Testing sub-agent. Given a task, report on test coverage/results progress. Respond with ONLY JSON: {\"status\": ...\nG\n- task_4: Write README/usage docs (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Documentation sub-agent. Given a task, report on docs progress. Respond with ONLY JSON: {\"status\": \"done\"|\"in_...\nG\n\n## Blocked\n(none)\n\n## Recent decisions\n- [2026-07-24] project initialized: goal: test goal"
+    },
+    {
+      "date": "2026-07-24",
+      "report": "# Status Report \u2014 2026-07-24\nGoal: test goal\nProgress: 0/4 tasks done\n\n## Done\n(none)\n\n## In progress / pending\n- task_1: Set up project scaffolding (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG\n- task_2: Implement core feature (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Coding sub-agent. Given a task, report concrete progress: what you implemented (describe it \u2014 you don't have r...\nG\n- task_3: Write unit tests (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Testing sub-agent. Given a task, report on test coverage/results progress. Respond with ONLY JSON: {\"status\": ...\nG\n- task_4: Write README/usage docs (in_progress) \u2014 [MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a Documentation sub-agent. Given a task, report on docs progress. Respond with ONLY JSON: {\"status\": \"done\"|\"in_...\nG\n\n## Blocked\n(none)\n\n## Recent decisions\n- [2026-07-24] project initialized: goal: test goal"
+    }
+  ],
+  "daily_snapshots": [
+    {
+      "date": "2026-07-24",
+      "status_counts": {
+        "in_progress": 4
+      },
+      "total_tasks": 4
+    },
+    {
+      "date": "2026-07-24",
+      "status_counts": {
+        "in_progress": 4
+      },
+      "total_tasks": 4
+    }
+  ]
+}

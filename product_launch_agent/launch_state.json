@@ -1,0 +1,45 @@
+{
+  "brief": "We're launching FocusFlow, a browser extension that blocks distracting sites using AI-detected work context instead of static blocklists. Target audience: knowledge workers and students who struggle with focus. Launching in 2 weeks.",
+  "research_summary": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a launch strategist. Given a product brief and raw research notes about\nthe target audience and competitors, wri...\nGiven input, a reasonable placeholder analysis/decision was generated.",
+  "items": {
+    "item_1": {
+      "id": "item_1",
+      "type": "blog",
+      "channel": "company_blog",
+      "day_offset": -3,
+      "topic": "We're launching FocusFlow, a browser extension that blocks distracting sites usi",
+      "status": "scheduled",
+      "draft": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a marketing copywriter. Write the content described by the calendar item.\nblog -> ~200 words with a headline. so...\nGiven input, a reasonable placeholder analysis/decision was generated.",
+      "revisions": 0,
+      "rejection_history": [],
+      "adapted": false,
+      "schedule_confirmation": "sched_0001"
+    },
+    "item_2": {
+      "id": "item_2",
+      "type": "social",
+      "channel": "twitter",
+      "day_offset": 0,
+      "topic": "We're launching FocusFlow, a browser extension that blocks distracting sites usi",
+      "status": "scheduled",
+      "draft": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a marketing copywriter. Write the content described by the calendar item.\nblog -> ~200 words with a headline. so...\nGiven input, a reasonable placeholder analysis/decision was generated.",
+      "revisions": 0,
+      "rejection_history": [],
+      "adapted": false,
+      "schedule_confirmation": "sched_0002"
+    },
+    "item_3": {
+      "id": "item_3",
+      "type": "email",
+      "channel": "email_newsletter",
+      "day_offset": 0,
+      "topic": "We're launching FocusFlow, a browser extension that blocks distracting sites usi",
+      "status": "scheduled",
+      "draft": "[MOCK LLM RESPONSE \u2014 set OPENROUTER_API_KEY for real output]\nSystem focus: You are a marketing copywriter. Write the content described by the calendar item.\nblog -> ~200 words with a headline. so...\nGiven input, a reasonable placeholder analysis/decision was generated.",
+      "revisions": 0,
+      "rejection_history": [],
+      "adapted": false,
+      "schedule_confirmation": "sched_0003"
+    }
+  }
+}
