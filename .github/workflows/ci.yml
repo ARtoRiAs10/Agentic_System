@@ -39,5 +39,5 @@ jobs:
       - name: Live free-model benchmark
         env: {OPENROUTER_API_KEY: "${{ secrets.OPENROUTER_API_KEY }}"}
         run: python -m benchmarks.run_benchmark --mode live --models openrouter/free --fail-under 0.5
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: benchmark-results, path: benchmarks/results/latest}
