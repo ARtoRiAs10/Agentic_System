@@ -1,0 +1,1 @@
+A content item has been rejected multiple times by stakeholders and isn't converging. Propose an adapted version of the plan for this item ONLY: either simplify the topic/scope, or change the channel to something lower-risk. Respond with ONLY JSON matching the original item schema: {"id": "...", "type": "...", "channel": "...", "day_offset": <int>, "topic": "..."}

@@ -1,0 +1,2 @@
+# ADR 0002: Free-tier models only, enforced in code
+Context: smoke demos must cost $0; free catalog churns (old default expired). Decision: reject any non-`:free`/non-router model at client+config; default `openrouter/free`; fallback chain configurable but free-validated; live catalog via `/models` zero-pricing filter. Consequences: occasional model expiry = config change + `scripts/check_free_models.py`; live benchmark gate lower (0.5) than mock (0.9).

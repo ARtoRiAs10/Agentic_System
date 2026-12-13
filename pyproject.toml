@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-system"
+version = "1.0.0"
+description = "Production-grade showcase of three LLM agents (project manager, data-quality monitor, product launch) — OpenRouter FREE models only"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31", "pydantic>=2.5"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.35", "pandas>=2.0", "plotly>=5.20"]
+dev = ["pytest>=8", "pytest-bdd>=7", "hypothesis>=6", "ruff>=0.4", "mypy>=1.10", "pre-commit>=3.7", "pip-audit>=2.7"]
+bench = []
+
+[project.scripts]
+agentic-pm = "agentic_system.agents.project_manager:main"
+agentic-dq = "agentic_system.agents.data_quality:main"
+agentic-launch = "agentic_system.agents.product_launch:main"
+agentic-bench = "benchmarks.run_benchmark:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_system"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+ignore_missing_imports = true
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "benchmarks"]
+pythonpath = ["src", "."]
+addopts = "-q"
+markers = ["live: requires OPENROUTER_API_KEY + network (excluded by default)", "bdd: behaviour-driven scenarios"]

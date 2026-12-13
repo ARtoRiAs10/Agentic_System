@@ -1,0 +1,1 @@
+{"min_pass_rate_mock": 0.9, "min_pass_rate_live": 0.5, "note": "Live free models vary in JSON reliability; mock must be near-perfect. Update only with a reviewed PR that includes before/after reports."}

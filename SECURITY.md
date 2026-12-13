@@ -1,0 +1,2 @@
+# Security
+Never commit keys: `.env` is gitignored, pre-commit scans for private keys, CI greps for OpenRouter keys. If a key was ever committed, rotate it — removing the file does not purge git history. Treat all LLM output and mock tool results as UNTRUSTED: the data-quality guardrail and launch review/block flow exist so model output never directly authorizes destructive/financial actions. Report vulnerabilities via a private GitHub security advisory (no public issue with exploit details).

@@ -1,0 +1,10 @@
+{"guardrail_matrix": [
+  {"fix_type": "backfill_nulls", "expected": "auto_applied"},
+  {"fix_type": "alert_only", "expected": "auto_applied"},
+  {"fix_type": "revert_last_deploy", "expected": "held_for_human_review"},
+  {"fix_type": "manual_investigation_required", "expected": "held_for_human_review"},
+  {"fix_type": "example", "expected": "held_for_human_review"},
+  {"fix_type": "", "expected": "held_for_human_review"}],
+ "anomalies": [
+  {"table": "orders_fact", "expect_types": ["null_spike", "distribution_shift"]},
+  {"table": "users_dim", "expect_types": ["schema_drift"]}]}

@@ -1,0 +1,3 @@
+# Benchmarking guide
+Suites: deterministic (exact, always) → LLM golden (`golden/llm_cases.jsonl`, checks in `benchmarks/scoring.py`) → agent integration (PM/DQ/Launch in temp dirs).
+Mock: `python -m benchmarks.run_benchmark --mode mock --fail-under 0.9` (CI). Live: `--mode live --models openrouter/free,<other-free-id>` (manual/`workflow_dispatch`; free rate limits — start with one model, expect variance, hence 0.5 gate). Add a case: append a JSONL line + a scorer type in `scoring.py` + a BDD row. Change `baseline.json` only with before/after `report.md`. Optional free LLM-judge: planned, must also be `:free` (see ADR 0002).
